@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e9edf2;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #1f2933;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 740px;
+  margin: 28px auto;
+  padding: 28px 34px 34px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 6px;
+  border-top: 6px solid #264653;
+  box-shadow: 0 2px 12px rgba(31, 41, 51, 0.18);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  color: #264653;
+}
+h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #264653;
+}
+
+.note {
+  margin: 0 0 22px;
+  color: #5b6770;
+}
+
+.task {
+  margin-bottom: 22px;
+  padding: 18px 20px 14px;
+  border: 1px solid #c9d1d9;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.caption {
+  margin: 0 0 12px;
+  color: #5b6770;
+}
+
+.line {
+  margin: 4px 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin-bottom: 12px;
+}
+
+.row > label {
+  width: 90px;
+  font-weight: 600;
+}
+
+.row input {
+  flex: 1;
+  min-width: 200px;
+  padding: 9px 12px;
+  border: 1px solid #aeb8c2;
+  border-radius: 4px;
+  font: inherit;
+  background: #fff;
+}
+
+input:focus {
+  outline: 2px solid #e9a23b;
+  outline-offset: 1px;
+}
+
+.error {
+  border-color: #c0392b !important;
+  background: #fdf1ef !important;
+}
+
+.result-row input {
+  background: #f6efe0;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 6px 0 16px;
+}
+
+button {
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 4px;
+  background: #dde3e9;
+  color: #1f2933;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #cdd5dc;
+}
+
+button.main {
+  background: #264653;
+  color: #fff;
+}
+button.main:hover {
+  background: #1b3440;
+}
+
+@media (max-width: 560px) {
+  .page {
+    margin: 12px;
+    padding: 20px 16px 20px;
+  }
+  .task {
+    padding: 14px 12px 10px;
+  }
+  .row > label {
+    width: 100%;
+  }
+}
